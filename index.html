@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estratégia Instagram — @cjotarasteirinhas</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --pink: #dc2eda;
+  --pink2: #c510cc;
+  --pink-light: #fff0f8;
+  --pink-pale: #fdf6fb;
+  --pink-soft: #fce4f3;
+  --white: #ffffff;
+  --off: #fdf8fc;
+  --ink: #1a0a14;
+  --mid: #6b4460;
+  --muted: #b08aa0;
+  --line: #f0dcea;
+  --grad: linear-gradient(135deg, #dc2eda 0%, #c510cc 100%);
+  --red: #ff3b5c;
+  --green: #00c97a;
+  --orange: #ff8c00;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--white); color:var(--ink); font-family:'Nunito',sans-serif; font-size:15px; line-height:1.6; }
+
+/* COVER */
+.cover { background:var(--white); min-height:100vh; display:grid; grid-template-rows:auto 1fr auto; overflow:hidden; }
+.cover-bar { background:var(--grad); padding:14px 60px; display:flex; align-items:center; justify-content:space-between; }
+.cover-bar span { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,.85); }
+.cover-body { display:grid; grid-template-columns:1fr 1fr; gap:0; padding:60px; align-items:center; }
+.cover-badge { display:inline-flex; align-items:center; gap:8px; background:var(--pink-soft); border-radius:100px; padding:8px 18px; margin-bottom:24px; }
+.cover-badge .dot { width:6px; height:6px; border-radius:50%; background:var(--pink); }
+.cover-badge span { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--pink); }
+.cover-h1 { font-family:'Outfit',sans-serif; font-size:clamp(48px,7vw,88px); font-weight:900; line-height:.92; color:var(--ink); margin-bottom:22px; letter-spacing:-2px; }
+.cover-h1 span { background:var(--grad); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; display:block; }
+.cover-desc { font-family:'Nunito',sans-serif; font-size:16px; font-weight:500; color:var(--mid); line-height:1.7; max-width:420px; margin-bottom:32px; }
+.cover-pills { display:flex; flex-wrap:wrap; gap:10px; }
+.cover-pill { font-family:'Outfit',sans-serif; font-size:12px; font-weight:700; padding:7px 16px; border-radius:100px; border:2px solid var(--line); color:var(--mid); }
+.cover-right { display:flex; justify-content:flex-end; align-items:center; }
+.cover-card { background:var(--pink-pale); border-radius:24px; padding:36px; width:340px; border:2px solid var(--line); }
+.cover-card .ctitle { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:20px; }
+.stat-row { display:flex; align-items:center; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--line); }
+.stat-row:last-child { border-bottom:none; }
+.stat-row .sl { font-family:'Nunito',sans-serif; font-size:13px; font-weight:600; color:var(--mid); }
+.stat-row .sv { font-family:'Outfit',sans-serif; font-size:22px; font-weight:900; color:var(--pink); }
+.cover-bot { padding:24px 60px; border-top:2px solid var(--pink-soft); display:flex; align-items:center; justify-content:space-between; }
+.cover-bot .handle { font-family:'Outfit',sans-serif; font-size:15px; font-weight:800; color:var(--pink); }
+.cover-bot .dt { font-family:'Nunito',sans-serif; font-size:12px; font-weight:600; color:var(--muted); }
+
+/* PAGE */
+.page { max-width:940px; margin:0 auto; padding:64px 40px; }
+.section { margin-bottom:72px; }
+.eyebrow { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:8px; display:flex; align-items:center; gap:8px; }
+.eyebrow::before { content:''; width:20px; height:3px; background:var(--grad); border-radius:10px; display:inline-block; }
+.sec-title { font-family:'Outfit',sans-serif; font-size:clamp(26px,4vw,42px); font-weight:900; color:var(--ink); letter-spacing:-1px; line-height:1.05; margin-bottom:6px; }
+.sec-title span { color:var(--pink); }
+.sec-sub { font-family:'Nunito',sans-serif; font-size:15px; font-weight:500; color:var(--muted); margin-bottom:32px; }
+
+/* DATA STRIP */
+.dstrip { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; margin-bottom:20px; }
+.ditem { background:var(--pink-pale); border-radius:16px; padding:18px 12px; text-align:center; border:2px solid var(--line); }
+.ditem .dv { font-family:'Outfit',sans-serif; font-size:24px; font-weight:900; color:var(--pink); line-height:1; margin-bottom:4px; }
+.ditem .dl { font-family:'Nunito',sans-serif; font-size:10px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:1px; }
+
+.dstrip2 { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:20px; }
+
+.notas { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:20px; }
+.nota { background:var(--white); border:2px solid var(--line); border-radius:16px; padding:20px 14px; text-align:center; }
+.nota .nv { font-family:'Outfit',sans-serif; font-size:38px; font-weight:900; color:var(--pink); line-height:1; }
+.nota .nm { font-family:'Nunito',sans-serif; font-size:13px; font-weight:600; color:var(--muted); }
+.nota .nl { font-family:'Nunito',sans-serif; font-size:10px; font-weight:700; color:var(--mid); margin-top:5px; text-transform:uppercase; letter-spacing:1px; }
+
+.alert { background:var(--grad); border-radius:16px; padding:20px 26px; color:white; font-family:'Nunito',sans-serif; font-size:15px; font-weight:600; line-height:1.6; margin-bottom:16px; }
+.alert strong { font-family:'Outfit',sans-serif; font-weight:900; }
+
+.warn { background:#fff5f5; border:2px solid #ffd0d8; border-radius:16px; padding:18px 22px; font-family:'Nunito',sans-serif; font-size:14px; color:#8b0000; line-height:1.6; margin-bottom:16px; }
+.warn strong { font-family:'Outfit',sans-serif; font-weight:800; }
+
+/* FMT SPLIT */
+.fmt-split { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-bottom:20px; }
+.fmt-split-item { background:var(--pink-pale); border-radius:16px; padding:20px; border:2px solid var(--line); text-align:center; }
+.fmt-split-item .fsv { font-family:'Outfit',sans-serif; font-size:32px; font-weight:900; color:var(--pink); line-height:1; }
+.fmt-split-item .fss { font-family:'Outfit',sans-serif; font-size:13px; font-weight:700; color:var(--mid); margin:4px 0 2px; }
+.fmt-split-item .fsl { font-family:'Nunito',sans-serif; font-size:12px; color:var(--muted); line-height:1.4; }
+.fmt-split-item .badge-conv { display:inline-block; margin-top:8px; font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:1px; padding:3px 10px; border-radius:100px; }
+.b-green { background:#e0fff2; color:#007a4a; }
+.b-orange { background:#fff4e0; color:#8a4f00; }
+.b-muted { background:var(--pink-soft); color:var(--pink); }
+
+/* TABLES */
+.tbl { width:100%; border-collapse:collapse; margin-bottom:20px; }
+.tbl thead th { background:var(--pink-pale); padding:11px 13px; text-align:left; font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--pink); border-bottom:2px solid var(--line); }
+.tbl tbody td { padding:12px 13px; border-bottom:1px solid var(--line); font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); vertical-align:middle; }
+.tbl tbody tr:hover td { background:var(--pink-pale); }
+.rank { font-family:'Outfit',sans-serif; font-size:20px; font-weight:900; color:var(--pink-soft); }
+.nbold { font-family:'Outfit',sans-serif; font-size:16px; font-weight:900; color:var(--pink); }
+.pq { font-size:12px; color:var(--muted); font-style:italic; }
+.tag-b2b { font-family:'Outfit',sans-serif; font-size:9px; font-weight:700; letter-spacing:1px; padding:3px 8px; border-radius:100px; background:var(--pink-soft); color:var(--pink); }
+.tag-top { background:#e0fff2; color:#007a4a; }
+.tag-bot { background:#fff0e0; color:#a04000; }
+
+/* ERROS */
+.erros { display:flex; flex-direction:column; gap:12px; }
+.erro-card { border:2px solid var(--line); border-radius:16px; overflow:hidden; }
+.erro-head { background:var(--grad); padding:14px 20px; display:flex; align-items:center; gap:12px; }
+.erro-head .enum { font-family:'Outfit',sans-serif; font-size:22px; font-weight:900; color:rgba(255,255,255,.35); line-height:1; }
+.erro-head .etitle { font-family:'Outfit',sans-serif; font-size:15px; font-weight:800; color:var(--white); letter-spacing:-.3px; }
+.erro-head .esev { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:1px; padding:4px 10px; border-radius:100px; margin-left:auto; white-space:nowrap; }
+.sev-crit { background:rgba(255,255,255,.2); color:white; }
+.sev-alto { background:rgba(255,200,0,.25); color:#fff8c0; }
+.sev-med { background:rgba(255,255,255,.1); color:rgba(255,255,255,.7); }
+.erro-body { padding:16px 20px; }
+.erro-body .dado { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--pink); margin-bottom:4px; }
+.erro-body p { font-family:'Nunito',sans-serif; font-size:13px; color:var(--ink); line-height:1.6; margin-bottom:8px; }
+.erro-body .fix { font-family:'Nunito',sans-serif; font-size:13px; font-weight:700; color:var(--green); background:#e8fff4; border-radius:8px; padding:8px 12px; line-height:1.5; }
+.erro-body .fix::before { content:'✓ Fix: '; font-family:'Outfit',sans-serif; font-weight:900; }
+
+/* POSICIONAMENTO */
+.pos3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-bottom:16px; }
+.pos-card { background:var(--pink-pale); border-radius:18px; padding:22px 18px; border:2px solid var(--line); }
+.pos-card h4 { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:10px; }
+.pos-card p { font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); line-height:1.6; }
+.bio-card { background:var(--white); border-radius:18px; border:2px solid var(--pink); padding:24px 26px; margin-bottom:14px; }
+.bio-card .bl { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:12px; }
+.bio-card .bt { font-family:'Nunito',sans-serif; font-size:17px; font-weight:700; color:var(--ink); line-height:1.65; }
+.frase-card { background:var(--grad); border-radius:18px; padding:28px 34px; text-align:center; }
+.frase-card p { font-family:'Outfit',sans-serif; font-size:clamp(16px,2vw,21px); font-weight:800; color:var(--white); line-height:1.4; letter-spacing:-.3px; }
+.frase-card p em { font-style:normal; background:rgba(255,255,255,.2); border-radius:6px; padding:0 7px; }
+
+/* HOOKS */
+.hooks { display:flex; flex-direction:column; gap:10px; }
+.hook { background:var(--white); border:2px solid var(--line); border-radius:14px; padding:16px 18px; display:grid; grid-template-columns:50px 1fr auto; gap:14px; align-items:start; }
+.hook:hover { border-color:var(--pink); }
+.hn { font-family:'Outfit',sans-serif; font-size:30px; font-weight:900; color:var(--pink-soft); line-height:1; }
+.ht2 { font-family:'Outfit',sans-serif; font-size:15px; font-weight:700; color:var(--ink); line-height:1.35; margin-bottom:5px; }
+.hw { font-family:'Nunito',sans-serif; font-size:12px; color:var(--muted); line-height:1.5; }
+.ftag { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:1px; text-transform:uppercase; padding:5px 11px; border-radius:100px; white-space:nowrap; align-self:flex-start; }
+.t-reel { background:var(--pink-soft); color:var(--pink); }
+.t-carr { background:#fff0e8; color:#c05000; }
+
+/* FORMATOS */
+.fmt-grid { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+.fmt-card { background:var(--white); border:2px solid var(--line); border-radius:18px; padding:24px 20px; position:relative; overflow:hidden; }
+.fmt-card::before { content:''; position:absolute; top:0; left:0; right:0; height:4px; background:var(--grad); border-radius:4px 4px 0 0; }
+.fmt-card:nth-child(5) { grid-column:span 2; }
+.fmt-card h3 { font-family:'Outfit',sans-serif; font-size:16px; font-weight:800; color:var(--ink); margin-bottom:3px; letter-spacing:-.2px; }
+.fo { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--pink); margin-bottom:12px; }
+.fmt-card ul { list-style:none; }
+.fmt-card ul li { font-family:'Nunito',sans-serif; font-size:13px; color:var(--ink); padding:3px 0 3px 18px; position:relative; line-height:1.5; }
+.fmt-card ul li::before { content:'✦'; position:absolute; left:0; color:var(--pink); font-size:9px; top:5px; }
+.freq-b { display:inline-block; margin-top:12px; background:var(--pink-soft); color:var(--pink); font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:1px; padding:4px 13px; border-radius:100px; }
+
+/* 30 IDEIAS */
+.week-hdr { display:flex; align-items:center; gap:14px; margin:36px 0 14px; padding:13px 18px; background:var(--grad); border-radius:13px; }
+.wnum { font-family:'Outfit',sans-serif; font-size:34px; font-weight:900; color:rgba(255,255,255,.25); line-height:1; }
+.wlabel { font-family:'Outfit',sans-serif; font-size:17px; font-weight:800; color:var(--white); letter-spacing:-.3px; }
+.ideas { display:grid; grid-template-columns:1fr 1fr; gap:11px; }
+.idea { background:var(--white); border:2px solid var(--line); border-radius:14px; padding:16px 16px; }
+.it { font-family:'Outfit',sans-serif; font-size:14px; font-weight:800; color:var(--ink); margin-bottom:5px; line-height:1.3; letter-spacing:-.2px; }
+.ifmt { font-family:'Outfit',sans-serif; font-size:9px; font-weight:700; letter-spacing:2px; text-transform:uppercase; margin-bottom:9px; display:inline-block; padding:3px 9px; border-radius:100px; }
+.s1 .ifmt { background:var(--pink-soft); color:var(--pink); }
+.s2 .ifmt { background:#fff0e8; color:#c05000; }
+.s3 .ifmt { background:#f0f4ff; color:#3050c0; }
+.s4 .ifmt { background:#f0fff4; color:#207040; }
+.ilbl { font-family:'Outfit',sans-serif; font-size:9px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:2px; }
+.ihook { font-family:'Nunito',sans-serif; font-size:13px; font-style:italic; font-weight:600; color:var(--ink); margin-bottom:7px; line-height:1.4; }
+.icta { font-family:'Nunito',sans-serif; font-size:12px; color:var(--muted); line-height:1.4; }
+
+/* CHECKLIST */
+.chk-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:13px; }
+.chk-col { background:var(--white); border:2px solid var(--line); border-radius:18px; padding:22px 18px; }
+.chk-col h4 { font-family:'Outfit',sans-serif; font-size:13px; font-weight:800; color:var(--pink); margin-bottom:16px; padding-bottom:10px; border-bottom:2px solid var(--line); }
+.chk { display:flex; gap:9px; align-items:flex-start; margin-bottom:11px; }
+.chk-box { width:15px; height:15px; border:2px solid var(--pink); border-radius:4px; flex-shrink:0; margin-top:2px; }
+.chk p { font-family:'Nunito',sans-serif; font-size:13px; color:var(--ink); line-height:1.5; }
+
+/* SCRIPTS */
+.script { background:var(--white); border:2px solid var(--line); border-radius:18px; overflow:hidden; margin-bottom:22px; }
+.script-head { background:var(--grad); padding:16px 26px; display:flex; align-items:center; justify-content:space-between; }
+.script-head h3 { font-family:'Outfit',sans-serif; font-size:18px; font-weight:900; color:var(--white); letter-spacing:-.3px; }
+.script-head .dur { font-family:'Outfit',sans-serif; font-size:12px; font-weight:700; color:rgba(255,255,255,.7); letter-spacing:2px; }
+.script-body { padding:22px 26px; }
+.sc-row { display:grid; grid-template-columns:110px 1fr; gap:14px; padding-bottom:16px; margin-bottom:16px; border-bottom:1px solid var(--line); }
+.sc-row:last-of-type { border-bottom:none; padding-bottom:0; margin-bottom:0; }
+.sc-time { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--muted); padding-top:2px; }
+.sc-beat { font-family:'Outfit',sans-serif; font-size:9px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:5px; }
+.sc-text { font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); line-height:1.65; }
+.sc-text strong { color:var(--pink); font-family:'Outfit',sans-serif; font-weight:800; }
+.script-leg { background:var(--pink-pale); padding:18px 26px; border-top:2px solid var(--line); }
+.script-leg .ll { font-family:'Outfit',sans-serif; font-size:9px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:7px; }
+.script-leg p { font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); line-height:1.65; }
+.hts { display:flex; gap:7px; flex-wrap:wrap; margin-top:9px; }
+.ht { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; padding:3px 11px; border-radius:100px; background:var(--pink-soft); color:var(--pink); }
+
+/* CALENDÁRIO */
+.cal-table { width:100%; border-collapse:collapse; }
+.cal-table thead th { background:var(--grad); padding:11px 13px; text-align:left; font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,.9); }
+.cal-table tbody td { padding:11px 13px; border-bottom:1px solid var(--line); font-family:'Nunito',sans-serif; font-size:13px; color:var(--ink); vertical-align:middle; }
+.cal-table tbody tr:nth-child(even) td { background:var(--pink-pale); }
+.cdia { font-family:'Outfit',sans-serif; font-weight:900; font-size:15px; color:var(--pink); }
+.csem { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; color:var(--muted); }
+.cobj { font-size:12px; color:var(--muted); }
+.chora { font-family:'Outfit',sans-serif; font-weight:800; color:var(--pink); }
+.cfmt { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:1px; text-transform:uppercase; padding:3px 9px; border-radius:100px; display:inline-block; }
+.cfmt.reel { background:var(--pink-soft); color:var(--pink); }
+.cfmt.carr { background:#fff0e8; color:#c05000; }
+.cfmt.stor { background:#f0f4ff; color:#3050c0; }
+.cfmt.col { background:#f0fff4; color:#207040; }
+.cal-notes { display:grid; grid-template-columns:1fr 1fr 1fr; gap:13px; margin-top:18px; }
+.cal-note { background:var(--pink-pale); border-radius:14px; padding:16px 16px; border:2px solid var(--line); }
+.cal-note h5 { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--pink); margin-bottom:7px; }
+.cal-note p { font-family:'Nunito',sans-serif; font-size:13px; color:var(--ink); line-height:1.6; }
+
+/* MÉTRICAS */
+.met-grid { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+.met-card { background:var(--white); border:2px solid var(--line); border-radius:18px; padding:22px; }
+.mname { font-family:'Outfit',sans-serif; font-size:17px; font-weight:800; color:var(--ink); margin-bottom:5px; letter-spacing:-.2px; }
+.mdef { font-family:'Nunito',sans-serif; font-size:13px; color:var(--muted); margin-bottom:16px; line-height:1.5; font-style:italic; }
+.mtarget { font-family:'Outfit',sans-serif; font-size:42px; font-weight:900; color:var(--pink); line-height:1; }
+.mtlbl { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:12px; }
+.maction { border-top:2px solid var(--line); padding-top:11px; font-family:'Nunito',sans-serif; font-size:13px; color:var(--ink); line-height:1.5; }
+.maction strong { color:var(--pink); font-family:'Outfit',sans-serif; font-weight:800; }
+
+/* OPORTUNIDADES */
+.oport { display:flex; flex-direction:column; gap:14px; }
+.op-card { border:2px solid var(--line); border-radius:16px; overflow:hidden; }
+.op-head { background:var(--pink-pale); padding:14px 20px; display:flex; align-items:center; gap:12px; border-bottom:2px solid var(--line); }
+.op-head .opnum { font-family:'Outfit',sans-serif; font-size:13px; font-weight:900; background:var(--grad); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.op-head h4 { font-family:'Outfit',sans-serif; font-size:15px; font-weight:800; color:var(--ink); letter-spacing:-.2px; }
+.op-head .dado-tag { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:1px; padding:4px 10px; border-radius:100px; background:var(--pink-soft); color:var(--pink); margin-left:auto; white-space:nowrap; }
+.op-body { padding:16px 20px; }
+.op-body p { font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); line-height:1.65; margin-bottom:8px; }
+.op-body .acao { font-family:'Nunito',sans-serif; font-size:13px; font-weight:700; color:#007a4a; background:#e8fff4; border-radius:8px; padding:8px 12px; line-height:1.5; }
+.op-body .acao::before { content:'→ Como ativar: '; font-family:'Outfit',sans-serif; font-weight:900; }
+
+/* RESUMO EXEC */
+.exec-grid { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+.exec-card { background:var(--white); border:2px solid var(--line); border-radius:18px; padding:22px; }
+.exec-card.full { grid-column:span 2; }
+.exec-card h4 { font-family:'Outfit',sans-serif; font-size:10px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--pink); margin-bottom:11px; }
+.exec-card p { font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); line-height:1.7; }
+.exec-card ul { list-style:none; }
+.exec-card ul li { font-family:'Nunito',sans-serif; font-size:14px; color:var(--ink); padding:3px 0 3px 18px; position:relative; line-height:1.5; }
+.exec-card ul li::before { content:'✦'; position:absolute; left:0; color:var(--pink); font-size:9px; top:5px; }
+.big5 { font-family:'Outfit',sans-serif; font-size:64px; font-weight:900; color:var(--pink); line-height:1; }
+.never li { color:#c0204a !important; }
+.never li::before { color:#c0204a !important; }
+.amanha-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:13px; margin-top:20px; }
+.amanha-card { border-radius:16px; padding:20px; }
+.amanha-card h5 { font-family:'Outfit',sans-serif; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; margin-bottom:10px; }
+.amanha-card p { font-family:'Nunito',sans-serif; font-size:14px; line-height:1.6; }
+.a1 { background:var(--grad); } .a1 h5,.a1 p { color:white; }
+.a2 { background:#fff4e0; border:2px solid #ffd090; } .a2 h5 { color:#8a4f00; } .a2 p { color:#5a3000; }
+.a3 { background:#e8fff4; border:2px solid #90e0b8; } .a3 h5 { color:#005a30; } .a3 p { color:#003a20; }
+
+/* FOOTER */
+.footer { background:var(--grad); padding:22px 60px; display:flex; align-items:center; justify-content:space-between; margin-top:60px; }
+.footer p { font-family:'Outfit',sans-serif; font-size:12px; font-weight:700; color:rgba(255,255,255,.8); letter-spacing:1px; }
+.footer span { color:var(--white); }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-bar">
+    <span>Documento 2 — Sistema de Conteúdo + Dados Reais de Insights</span>
+    <span>Abril 2026</span>
+  </div>
+  <div class="cover-body">
+    <div>
+      <div class="cover-badge"><div class="dot"></div><span>@cjotarasteirinhas</span></div>
+      <div class="cover-h1">Estratégia<br><span>Instagram</span></div>
+      <p class="cover-desc">Plano de 30 dias construído sobre dados reais dos seus Insights — 264.424 views, 65.511 contas alcançadas, 8 erros rastreáveis, 4 oportunidades ocultas. Não é teoria — é o que os seus dados dizem.</p>
+      <div class="cover-pills">
+        <div class="cover-pill">Dados Reais de Insights</div>
+        <div class="cover-pill">10 Ganchos Virais</div>
+        <div class="cover-pill">30 Ideias Prontas</div>
+        <div class="cover-pill">3 Roteiros de Reel</div>
+        <div class="cover-pill">8 Erros + Fix</div>
+        <div class="cover-pill">4 Oportunidades Ocultas</div>
+      </div>
+    </div>
+    <div class="cover-right">
+      <div class="cover-card">
+        <div class="ctitle">Dados Reais — 30 dias</div>
+        <div class="stat-row"><span class="sl">Views totais</span><span class="sv">264K</span></div>
+        <div class="stat-row"><span class="sl">Contas alcançadas</span><span class="sv">65,5K</span></div>
+        <div class="stat-row"><span class="sl">Interações totais</span><span class="sv">3.018</span></div>
+        <div class="stat-row"><span class="sl">Visitas ao perfil</span><span class="sv">5.657</span></div>
+        <div class="stat-row"><span class="sl">Cliques no link</span><span class="sv">1.578</span></div>
+        <div class="stat-row"><span class="sl">Total de seguidores</span><span class="sv">121,2K</span></div>
+        <div class="stat-row"><span class="sl">Dia mais ativo</span><span class="sv">Sábado</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover-bot">
+    <span class="handle">@cjotarasteirinhas</span>
+    <span class="dt">Fábrica de Rasteirinhas · Atacado + Franquia Digital · Goiânia GO</span>
+  </div>
+</div>
+
+<div class="page">
+
+<!-- PANORAMA GERAL -->
+<div class="section">
+  <div class="eyebrow">Panorama — Dados Reais de Insights</div>
+  <div class="sec-title">Onde você <span>está hoje</span></div>
+  <div class="sec-sub">Tudo rastreável — coletado diretamente do Painel de Insights em abril de 2026</div>
+
+  <div class="dstrip">
+    <div class="ditem"><div class="dv">264K</div><div class="dl">Views (30 dias)</div></div>
+    <div class="ditem"><div class="dv">65,5K</div><div class="dl">Contas alcançadas</div></div>
+    <div class="ditem"><div class="dv">3.018</div><div class="dl">Interações totais</div></div>
+    <div class="ditem"><div class="dv">5.657</div><div class="dl">Visitas ao perfil</div></div>
+    <div class="ditem"><div class="dv">1.578</div><div class="dl">Cliques no link</div></div>
+  </div>
+
+  <div class="dstrip2">
+    <div class="ditem"><div class="dv">59,3%</div><div class="dl">Views de seguidores</div></div>
+    <div class="ditem"><div class="dv">40,7%</div><div class="dl">Views não-seguidores</div></div>
+    <div class="ditem"><div class="dv">1.518</div><div class="dl">Contas com engajamento</div></div>
+    <div class="ditem"><div class="dv">52.839</div><div class="dl">Usuários ativos sábado</div></div>
+  </div>
+
+  <div class="notas">
+    <div class="nota"><div class="nv">5,5</div><div class="nm">/10</div><div class="nl">Identidade</div></div>
+    <div class="nota"><div class="nv">6,0</div><div class="nm">/10</div><div class="nl">Qualidade de conteúdo</div></div>
+    <div class="nota"><div class="nv">3,5</div><div class="nm">/10</div><div class="nl">Saúde c/ algoritmo</div></div>
+    <div class="nota"><div class="nv">5,0</div><div class="nm">/10</div><div class="nl">Estratégia de conversão</div></div>
+  </div>
+
+  <div class="alert">
+    <strong>Diagnóstico central:</strong> O algoritmo classifica este perfil como "catálogo com surtos de creator". O Meta não sabe com consistência para qual cluster enviar o conteúdo — hora distribui para revendedoras, hora para consumidoras finais. O resultado: 59,3% das views ainda são de seguidores existentes, e os reels operacionais repetem o ciclo de destruir budget de distribuição conquistado pelos bons reels.
+  </div>
+
+  <div class="warn">
+    <strong>⚠️ Urgência imediata:</strong> Conta de anúncios desabilitada por pagamento pendente. Qualquer botão "Turbinar Reel" clicado neste período não está veiculando. Regularizar antes de qualquer outra ação.
+  </div>
+</div>
+
+<!-- MIX DE FORMATOS -->
+<div class="section">
+  <div class="eyebrow">Análise por Formato</div>
+  <div class="sec-title">O que cada <span>formato entrega</span></div>
+  <div class="sec-sub">Dados reais de views e interações — e o que isso significa para B2B atacado</div>
+
+  <div class="fmt-split">
+    <div class="fmt-split-item">
+      <div class="fsv">64,1%</div>
+      <div class="fss">Reels</div>
+      <div class="fsl">76,5% das interações totais. Alto alcance, baixa conversão imediata para atacado. Topo de funil.</div>
+      <span class="badge-conv b-orange">Taxa conversão: média</span>
+    </div>
+    <div class="fmt-split-item">
+      <div class="fsv">32%</div>
+      <div class="fss">Stories</div>
+      <div class="fsl">Apenas 14,4% das interações. Sendo usados como vitrine passiva — sem enquete, sem funil, sem qualificação.</div>
+      <span class="badge-conv b-muted">Potencial desperdiçado</span>
+    </div>
+    <div class="fmt-split-item">
+      <div class="fsv">3,9%</div>
+      <div class="fss">Carrosséis</div>
+      <div class="fsl">9,1% das interações com apenas 3,9% das views. Taxa conversão view→interação 2,3× maior que Reels. SUBUTILIZADO.</div>
+      <span class="badge-conv b-green">Maior taxa de conversão</span>
+    </div>
+  </div>
+
+  <div class="alert">
+    <strong>O dado mais importante desta análise:</strong> Carrosséis têm 2,3× mais conversão que Reels — e estão sendo publicados em frequência mínima (3 carrosséis em 90 dias vs. mais de 20 reels). Para B2B atacado, o carrossel é o formato que fecha pedido: mostra modelos, preços, giro real. Está sendo praticamente ignorado.
+  </div>
+</div>
+
+<!-- TOP PERFORMERS -->
+<div class="section">
+  <div class="eyebrow">Top 5 por Views — Dados Reais de Insights</div>
+  <div class="sec-title">O que <span>funcionou</span> e por quê</div>
+  <div class="sec-sub">Período: últimos 30 dias. Dado crítico: 4 dos 5 maiores reels são variações do mesmo tema</div>
+
+  <table class="tbl">
+    <thead>
+      <tr><th>#</th><th>Identificação</th><th>Data</th><th>Views</th><th>Interações</th><th>Salvamentos</th><th>Compart.</th><th>Gatilho principal</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="rank">1</td>
+        <td>"Eu quebrei minha empresa" — rosto chorando, close facial</td>
+        <td>21/mar</td>
+        <td class="nbold">19.700</td>
+        <td class="nbold">505</td>
+        <td class="nbold">60</td>
+        <td class="nbold">46</td>
+        <td class="pq">Rosto em choro = maior taxa de parada de scroll no nicho. 60 saves + 46 shares = 106 ações de intenção alta</td>
+      </tr>
+      <tr>
+        <td class="rank">2</td>
+        <td>"Eu quebrei minha empresa" — mão no rosto, versão desgosto</td>
+        <td>22/mar</td>
+        <td class="nbold">8.200</td>
+        <td class="nbold">303</td>
+        <td>—</td>
+        <td>—</td>
+        <td class="pq">Segundo reel do tema em 48h — algoritmo deu boost por momentum de distribuição do #1</td>
+      </tr>
+      <tr>
+        <td class="rank">3</td>
+        <td>"Eu quebrei minha empresa" — fábrica/estoque ao fundo</td>
+        <td>29/mar</td>
+        <td class="nbold">7.200</td>
+        <td class="nbold">166</td>
+        <td>—</td>
+        <td>—</td>
+        <td class="pq">Mais relevante para B2B: storytelling emocional + contexto de produto real ao fundo</td>
+      </tr>
+      <tr>
+        <td class="rank">4</td>
+        <td>Reel humor/meme empreendedora — áudio Billie Eilish WILDFLOWER</td>
+        <td>2/abr</td>
+        <td class="nbold">5.200</td>
+        <td class="nbold">—</td>
+        <td>—</td>
+        <td>3</td>
+        <td class="pq">Áudio trending + "marque um amigo" = maior taxa de shares do perfil. Awareness, não conversão B2B</td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td>"Eu quebrei minha empresa" — versão inicial do tema</td>
+        <td>20/mar</td>
+        <td class="nbold">4.900</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td class="pq">Reel "piloto" que desbloqueou a janela de distribuição dos top 3. Publicar 3-4 reels do mesmo tema em 72h replica o efeito</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="alert">
+    <strong>Padrão confirmado pelos dados:</strong> A janela 20–22 de março concentrou os 3 maiores reels do período. O algoritmo deu boost sequencial por detectar consistência de tema. Publicar 3 reels do mesmo tema em 72 horas pode replicar esse efeito. O tema "Eu quebrei" com CTA B2B no final ainda não existe no perfil — é a maior oportunidade não explorada.
+  </div>
+</div>
+
+<!-- BOTTOM PERFORMERS -->
+<div class="section">
+  <div class="eyebrow">Bottom 5 — Rejeição Algorítmica Ativa</div>
+  <div class="sec-title">O que <span>afundou</span> e por quê</div>
+  <div class="sec-sub">Com 121k seguidores, esses posts chegaram a menos de 0,03% da base — não foi limitação, foi punição</div>
+
+  <table class="tbl">
+    <thead>
+      <tr><th>#</th><th>Tipo identificado</th><th>Views</th><th>Erro central</th><th>Fix imediato</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="rank">1–2</td>
+        <td>Reels recém-publicados (dado inconclusivo — erro de indexação ou janela ainda aberta)</td>
+        <td class="nbold" style="color:var(--red)">0</td>
+        <td class="pq">Dado não conclusivo. Monitorar após 48h</td>
+        <td class="pq">Aguardar e verificar</td>
+      </tr>
+      <tr>
+        <td class="rank">3–4</td>
+        <td>Série "Mais um pedido saindo" — revendedora Jéssica (publicada 3x com hook idêntico em semanas consecutivas)</td>
+        <td class="nbold" style="color:var(--red)">1</td>
+        <td class="pq">Primeiro frame = caixa de papelão fechada. Sem rosto, sem texto, sem movimento. Algoritmo testou para 50-100 pessoas, detectou abandono &lt;2s, encerrou distribuição</td>
+        <td class="pq">Abrir com rosto da revendedora segurando o produto + texto: "Ela pediu segunda. Na quinta já estava vendendo."</td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td>"Dia de repor estoque" — bastidor de reposição, cena de rua</td>
+        <td class="nbold" style="color:var(--red)">38</td>
+        <td class="pq">Hook descritivo: "Dia de repor estoque 🛍️📦" — informa o que está acontecendo, não cria curiosidade sobre o que vai acontecer</td>
+        <td class="pq">Substituir por: "Esse estoque vai zerar em 3 dias. Veja o que saiu mais rápido e por quê."</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- 8 ERROS -->
+<div class="section">
+  <div class="eyebrow">Bloco de Erros — 8 Problemas Rastreáveis</div>
+  <div class="sec-title">8 Erros com <span>dados reais</span></div>
+  <div class="sec-sub">Sem generalidades — cada erro tem um dado específico que o comprova</div>
+
+  <div class="erros">
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">01</div>
+        <div class="etitle">Conta de anúncios desabilitada — impulsionamentos não veicularam</div>
+        <span class="esev sev-crit">CRÍTICO — URGENTE</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>Painel exibe: "Conta de anúncios desabilitada: não conseguimos processar seu pagamento." Qualquer botão "Turbinar Reel" clicado neste período não está veiculando. Alcance pago = zero.</p>
+        <div class="fix">Regularizar o pagamento antes de qualquer outra ação. É a mudança de maior impacto imediato.</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">02</div>
+        <div class="etitle">Série "pedido da Jéssica" publicada 3× com hook idêntico — algoritmo bloqueou</div>
+        <span class="esev sev-crit">CRÍTICO</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>Três reels com thumbnails de caixa/embalagem e caption "Mais um pedido saindo por aqui 📦 Pedido da Jéssica..." aparecem em 27/mar, 30/mar e data anterior — todos com menos de 10 views visíveis. O algoritmo aprendeu que esse hook não retém e para a distribuição mais rápido a cada versão subsequente.</p>
+        <div class="fix">Parar imediatamente esse formato. Arquivar os últimos 5 reels operacionais com menos de 200 views para limpar o sinal enviado ao algoritmo.</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">03</div>
+        <div class="etitle">Horário nobre (Sábado 18h–21h) não está sendo usado para os melhores posts</div>
+        <span class="esev sev-alto">ALTO IMPACTO</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>Insights confirmam: Sábado é o dia mais ativo com 52.839 usuários ativos — 3,5× mais que Segunda (15.185). Os top performers foram publicados em dias de semana (quinta e sexta). O melhor reel da semana publicado numa segunda desperdiça o horário nobre.</p>
+        <div class="fix">Publicar o reel principal de cada semana sempre no Sábado entre 18h–21h. Dias de semana para carrosséis e conteúdo de qualificação.</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">04</div>
+        <div class="etitle">Funil quebrado após a bio — 1.578 cliques indo para página sem CTA B2B</div>
+        <span class="esev sev-alto">ALTO IMPACTO</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>5.657 visitas ao perfil → 1.578 cliques no link externo. Taxa de conversão visita→clique: 27,9% — número aceitável. Problema: o link vai para Facebook/Linktree sem destino B2B claro. O tráfego está sendo perdido numa página intermediária sem CTA segmentado por atacado ou franquia.</p>
+        <div class="fix">Substituir o link da bio por uma landing page com dois botões: "Quero comprar no atacado (5+ pares)" e "Quero ser franqueada digital". Se apenas 5% dos 1.578 cliques convertessem em pedido de atacado = 79 pedidos/mês com esforço zero.</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">05</div>
+        <div class="etitle">Reel com 19.700 views não gerou nenhum conteúdo derivado</div>
+        <span class="esev sev-alto">ALTO IMPACTO</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>O reel de 21/março com 19.700 views e 505 interações — o maior do período — não gerou nenhum derivado identificável no feed. Para B2B, um reel que prova interesse máximo deveria gerar: versão carrossel com os aprendizados, Stories com a sequência, e segundo reel com mesmo tema + CTA de atacado. Nenhum dos três existe.</p>
+        <div class="fix">Derivar imediatamente: (1) carrossel "o que aprendi quebrando minha empresa", (2) reel do mesmo tema com CTA B2B no final: "se você quer entender o modelo da franquia, comenta FRANQUIA".</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">06</div>
+        <div class="etitle">Hashtag "#fypppppp..." com dezenas de "p" usada em pelo menos 1 reel</div>
+        <span class="esev sev-med">MÉDIO</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>Reel de 26/mar usa "#fypppppppppppppppppppppppppppppppppppppppppppppp" no caption. O Meta penaliza hashtags consideradas spam desde 2022 — repetições absurdas de letras enviam sinal negativo de qualidade ao algoritmo para esse post e potencialmente para o perfil.</p>
+        <div class="fix">Editar o post e remover a hashtag. Usar no máximo 5 hashtags por post, todas relevantes para o nicho: #rasteirinhasatacado, #franquiadigital, #revendedoras, #calcadosfemininos, #atacadoBrasil.</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">07</div>
+        <div class="etitle">Stories com 32% das views sendo usados como vitrine passiva, não como funil</div>
+        <span class="esev sev-alto">ALTO IMPACTO</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>Stories = 32% das views (≈ 84.600 views/mês) mas apenas 14,4% das interações. Proporção views/interações é a pior dos três formatos. Nenhum Story de enquete ou caixinha de perguntas foi identificado no período. 84.600 views por mês sendo desperdiçadas em reposts passivos.</p>
+        <div class="fix">Implementar mínimo 3 Stories semanais com dinâmica de resposta: enquete de qualificação ("Você já revende calçados?"), caixinha quinzenal ("O que te impede de começar?"), e link para WhatsApp após cada reel publicado.</div>
+      </div>
+    </div>
+
+    <div class="erro-card">
+      <div class="erro-head">
+        <div class="enum">08</div>
+        <div class="etitle">Carrossel publicado 3× em 90 dias — o formato de maior conversão está sendo ignorado</div>
+        <span class="esev sev-crit">CRÍTICO PARA B2B</span>
+      </div>
+      <div class="erro-body">
+        <div class="dado">Dado</div>
+        <p>3 carrosséis em 90 dias vs. mais de 20 reels. O carrossel tem 2,3× maior taxa de conversão view→interação que os Reels neste perfil. Para B2B atacado, é o formato ideal: permite mostrar múltiplos modelos, preços, condições, giro de estoque e depoimentos em sequência — exatamente o que uma lojista precisa para tomar decisão de pedido.</p>
+        <div class="fix">Publicar 1 carrossel B2B por semana (toda Terça ou Quinta). Mix ideal próximos 30 dias: Reels 50% + Carrosséis 30% + Stories diários + zero fotos estáticas.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- POSICIONAMENTO -->
+<div class="section">
+  <div class="eyebrow">Bloco 01</div>
+  <div class="sec-title">Posicionamento <span>Definitivo</span></div>
+  <div class="sec-sub">Quem você é, para quem fala e por que seguir</div>
+
+  <div class="pos3">
+    <div class="pos-card">
+      <h4>Quem é este perfil</h4>
+      <p>A maior fábrica de rasteirinhas personalizadas do Centro-Oeste. Uma fundadora que saiu do zero — duas vezes — e hoje tem mais de 5 mil revendedoras em todo o Brasil. História real, produto real, número real.</p>
+    </div>
+    <div class="pos-card">
+      <h4>Para quem fala</h4>
+      <p>Dois perfis distintos que precisam de comunicação diferente: (a) revendedora iniciante — tem medo de investir, quer começar com pouco; (b) lojista estabelecida — já vende, quer fornecedor confiável, decide por preço/prazo/giro. O perfil hoje atende quase só o (a). O (b) tem ticket maior e está sendo ignorado.</p>
+    </div>
+    <div class="pos-card">
+      <h4>Por que seguir</h4>
+      <p>Aqui você aprende a vender rasteirinhas online com quem passou pela falência, reconstruiu do zero e hoje tem o sistema funcionando. Sem teoria — produto real, número real, resultado real. E se você já é lojista: aqui tem o fornecedor que prova giro com dado concreto.</p>
+    </div>
+  </div>
+
+  <div class="bio-card">
+    <div class="bl">Bio reformulada — Instagram</div>
+    <div class="bt">
+      👟 Fábrica de rasteirinhas no atacado<br>
+      💻 Franquia digital — venda sem estoque<br>
+      📦 Mín. 5 pares · Entregamos em todo o Brasil<br>
+      🏷️ Personalizamos com sua marca<br>
+      👇 Comece aqui →
+    </div>
+  </div>
+
+  <div class="frase-card">
+    <p>"A CJ é a <em>fábrica das revendedoras</em> — de mulher pra mulher, do chão de fábrica até o primeiro pedido entregue."</p>
+  </div>
+</div>
+
+<!-- GANCHOS -->
+<div class="section">
+  <div class="eyebrow">Bloco 02</div>
+  <div class="sec-title">10 Ganchos <span>Virais</span> Prontos</div>
+  <div class="sec-sub">Cada gancho justificado com dado real do seu perfil</div>
+
+  <div class="hooks">
+    <div class="hook">
+      <div class="hn">01</div>
+      <div>
+        <div class="ht2">"Eu fui ao cartório assinar a falência da minha empresa. Hoje tenho mais de 5 mil revendedoras. Não foi sorte."</div>
+        <div class="hw">Replica o tema que gerou os 4 maiores reels do período (20–22/mar). Adiciona dado concreto (5 mil revendedoras) que o original não tinha — aumenta credibilidade B2B.</div>
+      </div>
+      <span class="ftag t-reel">Reel · Sábado 18h</span>
+    </div>
+    <div class="hook">
+      <div class="hn">02</div>
+      <div>
+        <div class="ht2">"Eu quebrei porque comprava estoque sem saber o que vendia. Hoje ensino minhas franqueadas a fazerem o oposto."</div>
+        <div class="hw">Versão B2B intocada do tema mais performático. Usa o mesmo gancho emocional mas direciona para a proposta de valor real: franquia sem estoque = sem risco de encalhe. Estimativa baseada nos dados: 10–20k views potenciais.</div>
+      </div>
+      <span class="ftag t-reel">Reel · Sábado 18h</span>
+    </div>
+    <div class="hook">
+      <div class="hn">03</div>
+      <div>
+        <div class="ht2">"Quanto uma franqueada da CJ ganha no primeiro mês? Os números reais — sem editar."</div>
+        <div class="hw">O reel "começar a vender online" teve 14 comentários — maior número de comentários do perfil — com esse mesmo gatilho de curiosidade financeira. Transparência com dados concretos gera compartilhamento imediato.</div>
+      </div>
+      <span class="ftag t-reel">Reel</span>
+    </div>
+    <div class="hook">
+      <div class="hn">04</div>
+      <div>
+        <div class="ht2">"Esse modelo vende sem nem precisar divulgar. Vou provar com os números."</div>
+        <div class="hw">Hook B2B direto: produto em mãos + dado de giro real. Atrai lojista com intenção de compra, não só quem se identifica com a história. CTA: "manda LISTA no direct".</div>
+      </div>
+      <span class="ftag t-reel">Reel · Dado concreto</span>
+    </div>
+    <div class="hook">
+      <div class="hn">05</div>
+      <div>
+        <div class="ht2">"5 modelos de rasteirinha que as minhas franqueadas vendem todo mês — independente da estação. Com os números."</div>
+        <div class="hw">Carrossel B2B de maior potencial de conversão. Com 2,3× mais taxa view→interação, esse formato com dado de giro real é o que fecha pedido de lojista estabelecida.</div>
+      </div>
+      <span class="ftag t-carr">Carrossel · Quinta</span>
+    </div>
+    <div class="hook">
+      <div class="hn">06</div>
+      <div>
+        <div class="ht2">"Sua vizinha começou a vender rasteirinha sem sair de casa. Você ainda vai ficar de fora?"</div>
+        <div class="hw">FOMO social com personagem próximo. Mesmo mecanismo dos posts de humor que geraram 3 compartilhamentos cada no perfil.</div>
+      </div>
+      <span class="ftag t-reel">Reel</span>
+    </div>
+    <div class="hook">
+      <div class="hn">07</div>
+      <div>
+        <div class="ht2">"Ela me mandou mensagem chorando dizendo que ia desistir. 3 meses depois, fez R$4.800 num único mês."</div>
+        <div class="hw">Storytelling de transformação com personagem real. O reel "eu quebrei + franquia" teve 18 comentários — maior de todos — com esse formato de arco emocional completo.</div>
+      </div>
+      <span class="ftag t-reel">Reel Collab</span>
+    </div>
+    <div class="hook">
+      <div class="hn">08</div>
+      <div>
+        <div class="ht2">"Você não precisa de loja, não precisa de estoque e não precisa de dinheiro pra começar. Mas tem um porém."</div>
+        <div class="hw">Loop de curiosidade em aberto: força assistir até o final para descobrir "o porém". Aumenta retenção e tempo de assistência — sinais mais pesados do algoritmo em 2025.</div>
+      </div>
+      <span class="ftag t-reel">Reel</span>
+    </div>
+    <div class="hook">
+      <div class="hn">09</div>
+      <div>
+        <div class="ht2">"Você já tem loja? Veja por que trabalhar com o meu estoque aumentou a margem de 3 revendedoras em Goiânia."</div>
+        <div class="hw">Gancho específico para lojista estabelecida (perfil B2B de ticket alto — completamente ignorado pelo conteúdo atual). Carrossel com dado concreto de margem.</div>
+      </div>
+      <span class="ftag t-carr">Carrossel · Lojista B2B</span>
+    </div>
+    <div class="hook">
+      <div class="hn">10</div>
+      <div>
+        <div class="ht2">"Esse pedido tem uma história por trás. Ela quase não mandou a mensagem."</div>
+        <div class="hw">Transforma reel de bastidor — que hoje morre com 1 view — em storytelling. Resolve o erro #2 dos bottom performers sem mudar o processo, só o gancho.</div>
+      </div>
+      <span class="ftag t-reel">Reel</span>
+    </div>
+  </div>
+</div>
+
+<!-- FORMATOS -->
+<div class="section">
+  <div class="eyebrow">Bloco 03</div>
+  <div class="sec-title">Biblioteca de <span>Formatos</span></div>
+  <div class="sec-sub">Mix ideal baseado nos dados: Reels 50% + Carrosséis 30% + Stories diários + 0% fotos estáticas</div>
+
+  <div class="fmt-grid">
+    <div class="fmt-card">
+      <h3>Reel de Storytelling Emocional</h3>
+      <div class="fo">Alcance + Distribuição Orgânica</div>
+      <ul>
+        <li>Rosto em câmera no frame inicial — obrigatório (dado confirmado nos top 5)</li>
+        <li>Texto sobreposto de impacto nos primeiros 3 segundos</li>
+        <li>Arco: queda → virada → resultado com dado concreto</li>
+        <li>Duração: 30–45s. Retenção &gt;35% é a meta</li>
+        <li>CTA B2B no final — não emocional: "comenta FRANQUIA"</li>
+        <li>Publicar no sábado 18h–21h (52.839 usuários ativos)</li>
+      </ul>
+      <span class="freq-b">3× por semana</span>
+    </div>
+    <div class="fmt-card">
+      <h3>Carrossel B2B — Conversão de Lojista</h3>
+      <div class="fo">Maior Taxa Conversão (2,3× Reel)</div>
+      <ul>
+        <li>Slide 1: hook com dado concreto (ex: "saiu 340 pares em março")</li>
+        <li>Slides 2–6: modelo + foto + preço atacado + giro real</li>
+        <li>Slide 7: CTA — "Quer a lista completa? Manda LISTA no direct"</li>
+        <li>Fundo branco + rosa/magenta — identidade atual aproveitada</li>
+        <li>Publicar Terça ou Quinta 18h</li>
+      </ul>
+      <span class="freq-b">1–2× por semana</span>
+    </div>
+    <div class="fmt-card">
+      <h3>Depoimento de Franqueada (Collab)</h3>
+      <div class="fo">Prova Social + Alcance Duplicado</div>
+      <ul>
+        <li>Franqueada real, celular próprio — sem produção</li>
+        <li>Número obrigatório: valor ganho, prazo, cidade</li>
+        <li>Publicar como Collab — aparece para seguidores dela também</li>
+        <li>Alcance duplicado sem custo adicional</li>
+      </ul>
+      <span class="freq-b">1× por semana — Sexta</span>
+    </div>
+    <div class="fmt-card">
+      <h3>Stories de Qualificação de Lead</h3>
+      <div class="fo">84.600 Views/Mês Desperdiçadas Hoje</div>
+      <ul>
+        <li>Enquete de qualificação B2B: "Você já revende calçados?" Sim / Ainda não</li>
+        <li>Caixinha quinzenal: "O que te impede de começar a revender?"</li>
+        <li>Repost de Reel nas primeiras 2h + enquete junto</li>
+        <li>Responder todo DM gerado pela enquete — lead qualificado</li>
+        <li>Link direto para WhatsApp após cada reel publicado</li>
+      </ul>
+      <span class="freq-b">Diário — mínimo 3 frames</span>
+    </div>
+    <div class="fmt-card">
+      <h3>Reel de Humor / Identificação</h3>
+      <div class="fo">Compartilhamento + Viralização</div>
+      <ul>
+        <li>Áudio trending (confirmar no Explorar antes de gravar) — replicar o mecanismo do reel 2/abr com Billie Eilish</li>
+        <li>CTA "marque um amigo" — maior taxa de shares do perfil</li>
+        <li>Expressão facial da fundadora como gancho visual</li>
+        <li>Duração: máximo 20 segundos</li>
+        <li>Objetivo: awareness e crescimento de base, não conversão direta</li>
+      </ul>
+      <span class="freq-b">1× por semana</span>
+    </div>
+  </div>
+</div>
+
+<!-- 30 IDEIAS -->
+<div class="section">
+  <div class="eyebrow">Bloco 04</div>
+  <div class="sec-title">30 Ideias de Conteúdo <span>Prontas</span></div>
+  <div class="sec-sub">Organizadas por semana com base no plano de 4 semanas da análise</div>
+
+  <div class="week-hdr"><div class="wnum">S1</div><div class="wlabel">Parar + Corrigir + Reativar (Dias 1–7)</div></div>
+  <div class="ideas">
+    <div class="idea s1">
+      <div class="it">Reel: "Quem é a CJ — tudo em 45 segundos"</div>
+      <span class="ifmt">Reel · Sábado 18h</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Fui ao cartório assinar a falência. Hoje tenho 5 mil revendedoras. Deixa eu te contar como."</div>
+      <div class="ilbl">CTA</div><div class="icta">Comenta FRANQUIA que mando tudo no direct — não emocional, B2B direto.</div>
+    </div>
+    <div class="idea s1">
+      <div class="it">Story: enquete de reativação da base morta</div>
+      <span class="ifmt">Story</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Você é revendedora, quer ser ou só me segue?" — qualifica a base de 121k</div>
+      <div class="ilbl">CTA</div><div class="icta">Responder individualmente quem votar em "quero ser" — funil imediato.</div>
+    </div>
+    <div class="idea s1">
+      <div class="it">Arquivar os 5 últimos reels operacionais (&lt;200 views)</div>
+      <span class="ifmt">Ação técnica</span>
+      <div class="ilbl">Por quê</div><div class="ihook">Limpar o sinal negativo acumulado no histórico do perfil. Dado: reels com 1 view consomem o budget de distribuição dos bons reels.</div>
+      <div class="ilbl">Impacto</div><div class="icta">Melhora o "budget de distribuição" inicial dos próximos reels publicados.</div>
+    </div>
+    <div class="idea s1">
+      <div class="it">Reel: "Eu quebrei porque comprava estoque sem saber o que vendia"</div>
+      <span class="ifmt">Reel · B2B</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Eu quebrei porque comprava estoque sem saber o que vendia. Hoje ensino minhas franqueadas a fazerem o oposto."</div>
+      <div class="ilbl">CTA</div><div class="icta">Comenta QUERO que te explico o modelo da franquia no direct.</div>
+    </div>
+    <div class="idea s1">
+      <div class="it">Regularizar conta de anúncios + corrigir hashtag #fypppp</div>
+      <span class="ifmt">Ação técnica urgente</span>
+      <div class="ilbl">Dado</div><div class="ihook">Conta desabilitada = alcance pago zero. Hashtag spam = sinal negativo ao algoritmo naquele post.</div>
+      <div class="ilbl">Fix</div><div class="icta">Regularizar pagamento. Editar o reel de 26/mar e remover #fyppppp.</div>
+    </div>
+    <div class="idea s1">
+      <div class="it">Carrossel derivado do reel de 19.700 views</div>
+      <span class="ifmt">Carrossel · Quinta</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"O que aprendi quebrando minha empresa — e como isso criou um modelo que funciona para 5 mil mulheres."</div>
+      <div class="ilbl">CTA</div><div class="icta">Salva esse carrossel. Cada slide é uma lição que custou caro pra aprender.</div>
+    </div>
+    <div class="idea s1">
+      <div class="it">Link da bio: substituir por landing page com 2 CTAs B2B</div>
+      <span class="ifmt">Ação técnica</span>
+      <div class="ilbl">Dado</div><div class="ihook">1.578 cliques/mês estão indo para página genérica. 5% de conversão = 79 pedidos/mês com tráfego que já existe.</div>
+      <div class="ilbl">Fix</div><div class="icta">Dois botões: "Quero comprar no atacado (5+ pares)" e "Quero ser franqueada digital".</div>
+    </div>
+  </div>
+
+  <div class="week-hdr"><div class="wnum">S2</div><div class="wlabel">Testar + Construir Autoridade B2B (Dias 8–14)</div></div>
+  <div class="ideas">
+    <div class="idea s2">
+      <div class="it">Reel Collab: 1º depoimento de franqueada com número concreto</div>
+      <span class="ifmt">Reel Collab · Sexta</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Eu morava de aluguel atrasado. Depois de 60 dias com a CJ: [número real]. Vou te mostrar o que mudou."</div>
+      <div class="ilbl">CTA</div><div class="icta">Comenta HISTÓRIA se você quer uma história assim. Collab = alcance duplicado.</div>
+    </div>
+    <div class="idea s2">
+      <div class="it">Carrossel B2B: 5 modelos mais vendidos com giro real</div>
+      <span class="ifmt">Carrossel · Terça</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"5 modelos que as minhas franqueadas vendem todo mês. Com os números reais de giro."</div>
+      <div class="ilbl">CTA</div><div class="icta">Quer a lista completa com preços? Manda LISTA no direct.</div>
+    </div>
+    <div class="idea s2">
+      <div class="it">Reel: "Esse estoque vai zerar em 3 dias" — bastidor com tensão</div>
+      <span class="ifmt">Reel</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Esse estoque vai zerar em 3 dias. Veja o que saiu mais rápido e por quê." — substitui "dia de repor estoque"</div>
+      <div class="ilbl">CTA</div><div class="icta">Comenta QUERO que te mando os modelos disponíveis agora.</div>
+    </div>
+    <div class="idea s2">
+      <div class="it">Reel: versão do tema "eu quebrei" com CTA B2B direto</div>
+      <span class="ifmt">Reel · Sábado 18h</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Eu quase perdi tudo. Hoje tenho mais de 5.000 revendedoras. Esse é o modelo que eu nunca contei em detalhe."</div>
+      <div class="ilbl">CTA</div><div class="icta">Se você quer entender como funciona a franquia, comenta FRANQUIA.</div>
+    </div>
+    <div class="idea s2">
+      <div class="it">Story: enquete de qualificação B2B — segunda-feira</div>
+      <span class="ifmt">Story</span>
+      <div class="ilbl">Gancho</div><div class="ihook">Enquete: "Você já revende calçados?" Sim / Ainda não — segmentar respostas</div>
+      <div class="ilbl">CTA</div><div class="icta">Responder as respostas "Ainda não" com proposta de franquia por DM. Lead quente.</div>
+    </div>
+    <div class="idea s2">
+      <div class="it">Carrossel: lojista estabelecida — "você já tem loja?"</div>
+      <span class="ifmt">Carrossel · B2B alto ticket</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Você já tem loja? Veja por que trabalhar com o meu estoque aumentou a margem de 3 revendedoras."</div>
+      <div class="ilbl">CTA</div><div class="icta">Primeiro carrossel específico para lojista estabelecida — perfil B2B de ticket alto completamente ignorado até agora.</div>
+    </div>
+    <div class="idea s2">
+      <div class="it">Story: caixinha de perguntas — quinta-feira</div>
+      <span class="ifmt">Story</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Me conta: o que te impede de começar a revender?"</div>
+      <div class="ilbl">CTA</div><div class="icta">Usar respostas como pauta de reel e triagem de leads quentes para follow-up.</div>
+    </div>
+  </div>
+
+  <div class="week-hdr"><div class="wnum">S3</div><div class="wlabel">Dobrar o que Funcionou + Viralização (Dias 15–21)</div></div>
+  <div class="ideas">
+    <div class="idea s3">
+      <div class="it">Avaliar: qual formato gerou mais comentários de intenção de compra</div>
+      <span class="ifmt">Análise</span>
+      <div class="ilbl">Critério B2B</div><div class="ihook">Não curtidas — saves + comentários com "quanto fica o frete?", "qual o pedido mínimo?", "manda o catálogo".</div>
+      <div class="ilbl">Ação</div><div class="icta">Dobrar o formato vencedor desta semana. Se carrossel ganhou: 2 carrosséis. Se reel B2B ganhou: 2 reels B2B.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Reel: 3 variações do tema top em 72 horas</div>
+      <span class="ifmt">Reel · 3× em 72h</span>
+      <div class="ilbl">Gancho</div><div class="ihook">Replicar a janela 20-22/março: publicar 3 reels do mesmo tema em 72h para explorar o momentum de distribuição algorítmica.</div>
+      <div class="ilbl">Dado</div><div class="icta">Essa janela gerou os 3 maiores reels do período. O algoritmo dá boost sequencial quando detecta consistência de tema.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Carrossel: como funciona a franquia digital — passo a passo</div>
+      <span class="ifmt">Carrossel · Terça</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Você vende. A gente embala. O produto vai no nome da sua marca. Entenda como em 7 slides."</div>
+      <div class="ilbl">CTA</div><div class="icta">Manda esse carrossel pra quem você quer chamar pra ser parceira.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Reel Collab: 2ª franqueada — estado diferente</div>
+      <span class="ifmt">Reel Collab · Sexta</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Eu moro no Pará e minha primeira venda foi pra uma cliente do Paraná. Sem sair de casa."</div>
+      <div class="ilbl">CTA</div><div class="icta">Alcance duplicado no segundo estado. Marca uma amiga que ainda acha que distância é problema.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Reel: humor com áudio trending</div>
+      <span class="ifmt">Reel</span>
+      <div class="ilbl">Gancho</div><div class="ihook">Replicar mecanismo do reel 2/abr (5.200 views): áudio trending + "marque um amigo" + identificação empreendedora</div>
+      <div class="ilbl">CTA</div><div class="icta">Confirmar o áudio trending no Explorar antes de gravar. Mesmo áudio = mais distribuição.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Story: série de qualificação — 3 frames com enquete + link</div>
+      <span class="ifmt">Story</span>
+      <div class="ilbl">Gancho</div><div class="ihook">Frame 1: enquete. Frame 2: resposta à enquete anterior. Frame 3: link direto para WhatsApp — (62) 98148-0687</div>
+      <div class="ilbl">Dado</div><div class="icta">84.600 views de Stories por mês sendo desperdiçadas. Esta sequência começa a monetizar esse tráfego.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Reel: números reais — "quanto uma franqueada ganha no 1º mês"</div>
+      <span class="ifmt">Reel · Sábado 18h</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Quanto uma franqueada da CJ ganha no primeiro mês? Vou te mostrar os números — sem editar."</div>
+      <div class="ilbl">CTA</div><div class="icta">Compartilha com alguém que precisa ver isso.</div>
+    </div>
+    <div class="idea s3">
+      <div class="it">Carrossel: "3 erros que matam a revenda no 1º mês"</div>
+      <span class="ifmt">Carrossel</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Erro #1: postar foto sem preço. Erro #2: esperar clientes chegarem. Erro #3: achar que o produto vende sozinho."</div>
+      <div class="ilbl">CTA</div><div class="icta">Salva esse carrossel. É o guia que dou para toda franqueada no primeiro dia.</div>
+    </div>
+  </div>
+
+  <div class="week-hdr"><div class="wnum">S4</div><div class="wlabel">Escala + Conversão Máxima (Dias 22–30)</div></div>
+  <div class="ideas">
+    <div class="idea s4">
+      <div class="it">Revisar dados: qual reel teve maior proporção saves/views</div>
+      <span class="ifmt">Análise</span>
+      <div class="ilbl">Critério</div><div class="ihook">Não views absolutas — saves/views. Esse é o sinal mais pesado para distribuição B2B em 2025.</div>
+      <div class="ilbl">Ação</div><div class="icta">Identificar e publicar 2 variações do reel com maior saves/views da semana 3.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Reel Collab: Sexta de Franqueada — resultado mês cheio</div>
+      <span class="ifmt">Reel Collab · Sexta</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"30 dias. R$[valor real]. Sem sair de casa. A história completa da [Nome]."</div>
+      <div class="ilbl">CTA</div><div class="icta">Protocolo: celular da franqueada, 30–40s, sem roteiro. Autenticidade converte mais que produção.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Reel: objeção principal — "não tenho dinheiro pra começar"</div>
+      <span class="ifmt">Reel · Sábado 18h</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Você não precisa de dinheiro pra começar. Mas tem um porém que ninguém fala."</div>
+      <div class="ilbl">CTA</div><div class="icta">Comenta COMO que eu te explico no direct agora.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Carrossel: transparência total — quanto custa começar com a CJ</div>
+      <span class="ifmt">Carrossel · Terça</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Transparência total: os números reais de investimento mínimo para começar com a CJ hoje."</div>
+      <div class="ilbl">CTA</div><div class="icta">Salva e manda pra sua sócia. Decisão de pedido começa aqui.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Story: CTA direto — link WhatsApp com urgência de vagas</div>
+      <span class="ifmt">Story</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Hoje tenho X vagas abertas pra novas franqueadas. Amanhã posso não ter."</div>
+      <div class="ilbl">CTA</div><div class="icta">Botão direto para WhatsApp — (62) 98148-0687. Fechamento do ciclo de 30 dias.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Reel: objeção — "tenho vergonha de vender"</div>
+      <span class="ifmt">Reel</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"Eu também tinha vergonha. Até o dia que o boleto venceu e eu não tinha como pagar."</div>
+      <div class="ilbl">CTA</div><div class="icta">Se você se identificou, comenta aqui. Não tô falando só da sua situação.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Reel: "Por que 2025 é o melhor ano pra começar" — dado de mercado</div>
+      <span class="ifmt">Reel</span>
+      <div class="ilbl">Gancho</div><div class="ihook">"O mercado de calçado feminino cresce 18% ao ano no Brasil. Sua cidade está esperando."</div>
+      <div class="ilbl">CTA</div><div class="icta">Me fala sua cidade nos comentários — te conto se tem demanda.</div>
+    </div>
+    <div class="idea s4">
+      <div class="it">Revisão final: contas com engajamento, saves/views, DMs de intenção</div>
+      <span class="ifmt">Análise de resultado</span>
+      <div class="ilbl">Meta</div><div class="ihook">Contas com engajamento: de 1.518 → 2.500–3.500/mês. DMs de intenção de compra mensuráveis.</div>
+      <div class="ilbl">Próximos 30 dias</div><div class="icta">Replicar os formatos vencedores. Eliminar o que não atingiu saves/views acima da média.</div>
+    </div>
+  </div>
+</div>
+
+<!-- CHECKLIST -->
+<div class="section">
+  <div class="eyebrow">Bloco 05</div>
+  <div class="sec-title">Checklist de <span>Qualidade</span></div>
+  <div class="sec-sub">Use antes e depois de cada post — sem exceção</div>
+
+  <div class="chk-grid">
+    <div class="chk-col">
+      <h4>Antes de Gravar</h4>
+      <div class="chk"><div class="chk-box"></div><p>O tema está no posicionamento definido — franquia / atacado / empreendedorismo feminino?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>O primeiro frame tem rosto humano? (dado confirmado — sem rosto = rejeição algorítmica)</p></div>
+      <div class="chk"><div class="chk-box"></div><p>O gancho dos primeiros 3 segundos está definido — sei exatamente a primeira frase?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>O conteúdo serve ao seguidor — não só mostra que a empresa está trabalhando?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Se for bastidor: tem história ou conflito que justifique alguém assistir?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>O CTA é B2B direto — não emocional ("comenta FRANQUIA", não "comenta se identificou")?</p></div>
+    </div>
+    <div class="chk-col">
+      <h4>Antes de Postar</h4>
+      <div class="chk"><div class="chk-box"></div><p>Os primeiros 3 segundos param o scroll? Testar assistindo sem áudio.</p></div>
+      <div class="chk"><div class="chk-box"></div><p>A legenda abre com gancho — não começa com "olá", "e aí" ou "hoje vim falar"?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Máximo 5 hashtags do nicho — sem #fyppppp ou hashtags genéricas?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Horário: Sábado 18h–21h para o melhor reel da semana? (52.839 usuários ativos)</p></div>
+      <div class="chk"><div class="chk-box"></div><p>A conta de anúncios está regularizada antes de clicar "Turbinar"?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Vou estar disponível para responder comentários na primeira hora?</p></div>
+    </div>
+    <div class="chk-col">
+      <h4>Depois de Postar</h4>
+      <div class="chk"><div class="chk-box"></div><p>Compartilhei nos Stories nas primeiras 2h com enquete de qualificação?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Respondi TODOS os comentários em até 2h — respostas de 2–3 linhas?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Quem comentou a palavra-chave do CTA: já abri o DM e mandei a oferta?</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Após 24h: qual foi a proporção saves/views? (meta: &gt;0,5% de saves sobre views)</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Após 72h: o post gerou comentários de intenção de compra? Se sim: derivar conteúdo.</p></div>
+      <div class="chk"><div class="chk-box"></div><p>Registrei o que funcionou para replicar o padrão na semana seguinte?</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<div class="section">
+  <div class="eyebrow">Bloco 06</div>
+  <div class="sec-title">3 Roteiros de Reel <span>Completos</span></div>
+  <div class="sec-sub">Construídos sobre os dados — Roteiro 1 replica o padrão dos top 5 com CTA B2B</div>
+
+  <div class="script">
+    <div class="script-head"><h3>Roteiro 1 — Viralização + CTA B2B (replica top 5)</h3><span class="dur">40 seg · Sábado 18h</span></div>
+    <div class="script-body">
+      <div class="sc-row">
+        <div class="sc-time">00:00–00:03</div>
+        <div><div class="sc-beat">Gancho — rosto em close</div>
+        <div class="sc-text"><strong>[TEXTO NA TELA]</strong> "Fui ao cartório assinar a falência. Hoje tenho 5 mil revendedoras." — Fundadora olha direto para a câmera. Pausa de 1 segundo. Sem introdução.</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:03–00:12</div>
+        <div><div class="sc-beat">Queda</div>
+        <div class="sc-text">"Em 2020 eu perdi tudo. Apartamento, carro, empresa. Assinei os documentos numa manhã de segunda-feira. Saí do cartório sem saber o que ia fazer da tarde."</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:12–00:28</div>
+        <div><div class="sc-beat">Virada</div>
+        <div class="sc-text">"Mas eu não desisti por uma coisa: eu sabia que o produto era bom. Recomeçei com R$300 de material e a mesa da sala. Sem loja, sem estoque grande, sem investimento alto."</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:28–00:40</div>
+        <div><div class="sc-beat">CTA B2B — não emocional</div>
+        <div class="sc-text">"Hoje são mais de 5 mil mulheres vendendo comigo em todo o Brasil com esse mesmo modelo — sem precisar de estoque próprio. Se você quer entender como funciona, comenta <strong>FRANQUIA</strong> aqui. Te mando tudo no direct em até 1 hora."</div></div>
+      </div>
+    </div>
+    <div class="script-leg">
+      <div class="ll">Legenda</div>
+      <p>Assinar a falência foi a coisa mais difícil que já fiz. Mas foi o dia em que decidi que aquela não ia ser minha última história. Hoje tenho mais de 5 mil revendedoras — e o modelo delas começa com zero estoque. 👇 Comenta FRANQUIA se você quer entender como.</p>
+      <div class="hts"><span class="ht">#rasteirinhasatacado</span><span class="ht">#franquiadigital</span><span class="ht">#empreendedorismofeminino</span><span class="ht">#revendedora</span><span class="ht">#vendaonline</span></div>
+    </div>
+  </div>
+
+  <div class="script">
+    <div class="script-head"><h3>Roteiro 2 — Autoridade B2B com Dado de Giro</h3><span class="dur">35 seg · Terça 18h</span></div>
+    <div class="script-body">
+      <div class="sc-row">
+        <div class="sc-time">00:00–00:03</div>
+        <div><div class="sc-beat">Gancho — produto em mãos</div>
+        <div class="sc-text"><strong>[TEXTO NA TELA]</strong> "Esse modelo vende sem precisar nem divulgar. Vou provar com os números." — produto em mãos, câmera próxima.</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:03–00:20</div>
+        <div><div class="sc-beat">Prova com dado real</div>
+        <div class="sc-text">"Esse modelo aqui [nome] saiu 340 pares só em março — em 18 estados diferentes. Esse [nome 2] é o favorito das revendedoras do Norte. Esse [nome 3] vende o ano inteiro, independente da estação. Não é gosto meu. É giro real de quem está na ponta vendendo."</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:20–00:28</div>
+        <div><div class="sc-beat">Autoridade</div>
+        <div class="sc-text">"Esses três modelos representam 60% de tudo que sai da nossa fábrica todo mês. Uma lojista que trabalha comigo não fica no escuro sobre o que comprar."</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:28–00:35</div>
+        <div><div class="sc-beat">CTA B2B</div>
+        <div class="sc-text">"Quer a lista completa com os modelos que mais giram e os preços de atacado? Manda <strong>LISTA</strong> no direct agora."</div></div>
+      </div>
+    </div>
+    <div class="script-leg">
+      <div class="ll">Legenda</div>
+      <p>Esses não são os mais bonitos. São os mais vendidos. Tem diferença. 📦 Quer a lista completa? Manda LISTA no direct — te mando com preço de atacado e giro do último mês.</p>
+      <div class="hts"><span class="ht">#rasteirinhasatacado</span><span class="ht">#modasfemininas</span><span class="ht">#revendedoras</span><span class="ht">#calcadosfemininos</span><span class="ht">#atacadoBrasil</span></div>
+    </div>
+  </div>
+
+  <div class="script">
+    <div class="script-head"><h3>Roteiro 3 — Conversão Direta (depoimento de franqueada)</h3><span class="dur">45 seg · Sexta 19h · Collab</span></div>
+    <div class="script-body">
+      <div class="sc-row">
+        <div class="sc-time">00:00–00:03</div>
+        <div><div class="sc-beat">Gancho — texto impacto</div>
+        <div class="sc-text"><strong>[TEXTO NA TELA]</strong> "Ela me mandou mensagem chorando dizendo que ia desistir." — Fundadora ou franqueada em câmera. Pausa de 1 segundo.</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:03–00:20</div>
+        <div><div class="sc-beat">História real</div>
+        <div class="sc-text">"A [Nome] entrou na franquia com muito medo. No primeiro mês não vendeu nada. Quase desistiu. Pediu pra ela não pausar — ajustamos o preço, a abordagem e a vitrine. No segundo mês: R$1.400. No terceiro: R$2.800."</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:20–00:35</div>
+        <div><div class="sc-beat">Modelo de negócio</div>
+        <div class="sc-text">"Ela não tinha loja. Não tinha estoque. Não tinha experiência. O que ela tinha era o produto certo e um sistema sem risco de encalhe. Você vende primeiro — a gente entrega. Isso é diferente de tudo que você já viu no atacado."</div></div>
+      </div>
+      <div class="sc-row">
+        <div class="sc-time">00:35–00:45</div>
+        <div><div class="sc-beat">CTA de conversão</div>
+        <div class="sc-text">"Se você quer ser a próxima história que conto aqui, comenta <strong>FRANQUIA</strong>. Te explico tudo no direct em até 1 hora."</div></div>
+      </div>
+    </div>
+    <div class="script-leg">
+      <div class="ll">Legenda</div>
+      <p>A [Nome] quase desistiu no primeiro mês. Quantas Márcias por aí já pararam antes de ver o resultado? Não deixa isso acontecer com você. 💬 Comenta FRANQUIA — te mando tudo agora.</p>
+      <div class="hts"><span class="ht">#franquiadigital</span><span class="ht">#rendaextracasa</span><span class="ht">#empreendedorismofeminino</span><span class="ht">#vendasonline</span><span class="ht">#rasteirinhas</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- CALENDÁRIO -->
+<div class="section">
+  <div class="eyebrow">Bloco 07</div>
+  <div class="sec-title">Calendário Editorial <span>30 Dias</span></div>
+  <div class="sec-sub">Baseado nos dados: Sábado 18h–21h = dia mais ativo (52.839 usuários). Melhor reel sempre no Sábado.</div>
+
+  <table class="cal-table">
+    <thead>
+      <tr><th>Dia</th><th>Sem.</th><th>Formato</th><th>Tema</th><th>Objetivo</th><th>Horário</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="cdia">Seg 14/04</td><td class="csem">S1</td><td><span class="cfmt stor">Story</span></td><td>Enquete reativação base: "Você é revendedora?"</td><td class="cobj">Qualificar 121k seguidores</td><td class="chora">18h</td></tr>
+      <tr><td class="cdia">Ter 15/04</td><td class="csem">S1</td><td><span class="cfmt carr">Carrossel</span></td><td>Derivado do reel 19.700 views — "o que aprendi quebrando"</td><td class="cobj">Conversão — 2,3× mais eficiente</td><td class="chora">18h</td></tr>
+      <tr><td class="cdia">Qui 17/04</td><td class="csem">S1</td><td><span class="cfmt reel">Reel</span></td><td>"Eu quebrei porque comprava estoque sem saber o que vendia" — CTA B2B</td><td class="cobj">Alcance + conversão</td><td class="chora">18h30</td></tr>
+      <tr><td class="cdia">Sex 18/04</td><td class="csem">S1</td><td><span class="cfmt stor">Story</span></td><td>Caixinha de perguntas: "O que te impede de começar a revender?"</td><td class="cobj">Qualificação de leads</td><td class="chora">19h</td></tr>
+      <tr><td class="cdia">Sáb 19/04</td><td class="csem">S1</td><td><span class="cfmt reel">Reel</span></td><td>"Quem é a CJ — tudo em 45 segundos" (Roteiro 1)</td><td class="cobj">Melhor reel no dia mais ativo</td><td class="chora">18h–21h</td></tr>
+      <tr><td class="cdia">Dom 20/04</td><td class="csem">S1</td><td><span class="cfmt reel">Reel</span></td><td>Versão 2 do tema "eu quebrei" — 3 reels em 72h</td><td class="cobj">Momentum algorítmico</td><td class="chora">10h</td></tr>
+      <tr><td class="cdia">Ter 22/04</td><td class="csem">S2</td><td><span class="cfmt carr">Carrossel</span></td><td>5 modelos mais vendidos com giro real (Roteiro 2)</td><td class="cobj">Conversão lojista B2B</td><td class="chora">18h</td></tr>
+      <tr><td class="cdia">Qui 24/04</td><td class="csem">S2</td><td><span class="cfmt reel">Reel</span></td><td>"Esse estoque vai zerar em 3 dias" — bastidor com tensão</td><td class="cobj">Substituição do formato falho</td><td class="chora">18h30</td></tr>
+      <tr><td class="cdia">Sex 25/04</td><td class="csem">S2</td><td><span class="cfmt col">Collab</span></td><td>SEXTA DE FRANQUEADA — 1º depoimento com número real (Roteiro 3)</td><td class="cobj">Prova social + alcance duplo</td><td class="chora">19h</td></tr>
+      <tr><td class="cdia">Sáb 26/04</td><td class="csem">S2</td><td><span class="cfmt reel">Reel</span></td><td>"Esse é o modelo que nunca contei em detalhe" — CTA B2B</td><td class="cobj">Melhor reel no dia mais ativo</td><td class="chora">18h–21h</td></tr>
+      <tr><td class="cdia">Ter 29/04</td><td class="csem">S3</td><td><span class="cfmt carr">Carrossel</span></td><td>Lojista estabelecida — "você já tem loja?"</td><td class="cobj">B2B alto ticket — ignorado até agora</td><td class="chora">18h</td></tr>
+      <tr><td class="cdia">Qui 01/05</td><td class="csem">S3</td><td><span class="cfmt reel">Reel</span></td><td>3 reels do mesmo tema em 72h — replicar janela 20-22/mar</td><td class="cobj">Momentum algorítmico</td><td class="chora">18h30</td></tr>
+      <tr><td class="cdia">Sex 02/05</td><td class="csem">S3</td><td><span class="cfmt col">Collab</span></td><td>SEXTA DE FRANQUEADA — estado diferente</td><td class="cobj">Alcance duplo em segundo estado</td><td class="chora">19h</td></tr>
+      <tr><td class="cdia">Sáb 03/05</td><td class="csem">S3</td><td><span class="cfmt reel">Reel</span></td><td>Humor com áudio trending — replicar reel 2/abr</td><td class="cobj">Compartilhamentos + awareness</td><td class="chora">18h–21h</td></tr>
+      <tr><td class="cdia">Ter 06/05</td><td class="csem">S4</td><td><span class="cfmt carr">Carrossel</span></td><td>Transparência total — quanto custa começar com a CJ</td><td class="cobj">Conversão decisão de pedido</td><td class="chora">18h</td></tr>
+      <tr><td class="cdia">Qui 08/05</td><td class="csem">S4</td><td><span class="cfmt reel">Reel</span></td><td>Objeção #1: "não tenho dinheiro pra começar"</td><td class="cobj">Conversão fundo de funil</td><td class="chora">18h30</td></tr>
+      <tr><td class="cdia">Sex 09/05</td><td class="csem">S4</td><td><span class="cfmt col">Collab</span></td><td>SEXTA DE FRANQUEADA — resultado mês cheio</td><td class="cobj">Fechamento do ciclo + conversão</td><td class="chora">19h</td></tr>
+      <tr><td class="cdia">Sáb 10/05</td><td class="csem">S4</td><td><span class="cfmt reel">Reel</span></td><td>Objeção #2: "tenho vergonha de vender"</td><td class="cobj">Melhor reel no dia mais ativo</td><td class="chora">18h–21h</td></tr>
+      <tr><td class="cdia">Dom 11/05</td><td class="csem">S4</td><td><span class="cfmt stor">Story</span></td><td>CTA final: link WhatsApp (62) 98148-0687 + urgência de vagas</td><td class="cobj">Fechamento do mês</td><td class="chora">10h</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cal-notes">
+    <div class="cal-note">
+      <h5>Horários — dados reais</h5>
+      <p>Sábado 18h–21h: 52.839 usuários ativos — 3,5× mais que Segunda. Publicar o melhor reel da semana sempre aqui. Terça/Quinta 18h: para carrosséis B2B.</p>
+    </div>
+    <div class="cal-note">
+      <h5>Stories — monetizar os 84k</h5>
+      <p>84.600 views/mês desperdiçadas hoje. Mínimo 3 frames por dia: 1 interativo (enquete/caixa), 1 repost de reel + enquete, 1 link direto para WhatsApp.</p>
+    </div>
+    <div class="cal-note">
+      <h5>Momentum algorítmico</h5>
+      <p>Semanas 1 e 3: publicar 3 reels do mesmo tema em 72h (replica a janela 20-22/mar que gerou os 3 maiores reels do período). Collabs toda sexta — alcance duplicado sem custo.</p>
+    </div>
+  </div>
+</div>
+
+<!-- MÉTRICAS -->
+<div class="section">
+  <div class="eyebrow">Bloco 08</div>
+  <div class="sec-title"><span>Métricas</span> — Metas com Baseline Real</div>
+  <div class="sec-sub">Partindo de onde você está hoje — dados coletados dos Insights de abril de 2026</div>
+
+  <div class="met-grid">
+    <div class="met-card">
+      <div class="mname">Contas com Engajamento</div>
+      <div class="mdef">Hoje: 1.518 contas/mês. Meta: 2.500–3.500. Métrica B2B mais honesta que taxa de engajamento.</div>
+      <div class="mtarget">3.500</div>
+      <div class="mtlbl">contas/mês — meta 30 dias</div>
+      <div class="maction"><strong>Se estiver baixo:</strong> aumentar frequência de carrosséis e responses a comentários nas primeiras 2h.</div>
+    </div>
+    <div class="met-card">
+      <div class="mname">Saves / Views (proporção)</div>
+      <div class="mdef">O Reel #1 de 21/mar teve 60 saves em 19.700 views = 0,3%. Esse é o sinal mais pesado para distribuição B2B em 2025.</div>
+      <div class="mtarget">0,5%+</div>
+      <div class="mtlbl">saves/views — meta por reel</div>
+      <div class="maction"><strong>Se estiver baixo:</strong> o conteúdo não tem utilidade prática percebida. Adicionar dado concreto ou lista salvável em cada reel.</div>
+    </div>
+    <div class="met-card">
+      <div class="mname">Cliques no Link da Bio</div>
+      <div class="mdef">Hoje: 1.578 cliques/mês. Com landing page B2B segmentada, a meta é manter o volume e aumentar a conversão.</div>
+      <div class="mtarget">1.578+</div>
+      <div class="mtlbl">cliques/mês — manter e converter</div>
+      <div class="maction"><strong>Ação imediata:</strong> substituir o link por landing page com dois CTAs B2B. 5% de conversão = 79 pedidos/mês com tráfego que já existe.</div>
+    </div>
+    <div class="met-card">
+      <div class="mname">DMs de Intenção de Compra</div>
+      <div class="mdef">Mensagens com "quero saber mais sobre o atacado/franquia" por semana. KPI de vendas direto. Hoje não mensurado.</div>
+      <div class="mtarget">20+</div>
+      <div class="mtlbl">DMs qualificados/semana — meta semana 3–4</div>
+      <div class="maction"><strong>Se estiver baixo:</strong> o CTA nos reels não está sendo B2B direto. Substituir CTAs emocionais por palavras-chave: FRANQUIA, LISTA, QUERO.</div>
+    </div>
+    <div class="met-card">
+      <div class="mname">Visitas ao Perfil</div>
+      <div class="mdef">Hoje: 5.657 visitas/mês. Taxa visita→clique no link: 27,9% — aceitável. O problema é o destino do link, não o volume.</div>
+      <div class="mtarget">7.000+</div>
+      <div class="mtlbl">visitas/mês — meta 30 dias</div>
+      <div class="maction"><strong>Se estiver baixo:</strong> Stories interativos com enquete geram visita de perfil imediata. Implementar diariamente.</div>
+    </div>
+    <div class="met-card">
+      <div class="mname">Reels com 500+ Interações</div>
+      <div class="mdef">Hoje: apenas 1 reel com mais de 500 interações no período (o de 21/mar com 505). Meta: 3–5 por mês.</div>
+      <div class="mtarget">3–5</div>
+      <div class="mtlbl">reels com 500+ interações/mês</div>
+      <div class="maction"><strong>Como chegar lá:</strong> publicar variações do tema "eu quebrei" com CTA B2B no Sábado 18h. É o único tema que já provou chegar a esse patamar neste perfil.</div>
+    </div>
+  </div>
+</div>
+
+<!-- OPORTUNIDADES OCULTAS -->
+<div class="section">
+  <div class="eyebrow">Bloco — Oportunidades Ocultas</div>
+  <div class="sec-title">4 Oportunidades <span>com Dado</span></div>
+  <div class="sec-sub">Baseadas exclusivamente nos dados coletados — sem teoria genérica</div>
+
+  <div class="oport">
+    <div class="op-card">
+      <div class="op-head">
+        <div class="opnum">01</div>
+        <h4>1.578 cliques no link/mês não estão sendo convertidos</h4>
+        <span class="dado-tag">Dado: 1.578 cliques</span>
+      </div>
+      <div class="op-body">
+        <p>Com 1.578 pessoas clicando no link externo mensalmente, esse tráfego deveria chegar numa landing page com dois CTAs separados: "Quero comprar no atacado (5+ pares)" e "Quero ser franqueada digital". Hoje vai para um link agregador genérico sem CTA B2B segmentado.</p>
+        <div class="acao">Criar landing page com dois botões antes de qualquer outra mudança. Se apenas 5% convertesse em pedido de atacado = 79 pedidos/mês com tráfego que já existe — custo zero adicional.</div>
+      </div>
+    </div>
+    <div class="op-card">
+      <div class="op-head">
+        <div class="opnum">02</div>
+        <h4>84.600 views em Stories/mês sendo desperdiçadas em conteúdo passivo</h4>
+        <span class="dado-tag">Dado: 32% × 264k views</span>
+      </div>
+      <div class="op-body">
+        <p>32% de 264.424 views = aproximadamente 84.600 views em Stories por mês. Zero Stories de enquete ou caixinha identificados no período. Esse tráfego já existe e está sendo convertido em nada.</p>
+        <div class="acao">Três Stories semanais com enquete de qualificação B2B. As respostas viram triagem de lead: quem responde "Ainda não revendo mas quero" = DM de follow-up imediato.</div>
+      </div>
+    </div>
+    <div class="op-card">
+      <div class="op-head">
+        <div class="opnum">03</div>
+        <h4>O tema de 19.700 views nunca foi usado com CTA B2B</h4>
+        <span class="dado-tag">Dado: 4 dos top 5 = mesmo tema</span>
+      </div>
+      <div class="op-body">
+        <p>Todos os reels do tema "Eu quebrei minha empresa" foram construídos com CTA emocional/motivacional no final. Nenhum foi construído com CTA B2B. O ângulo inexplorado: "Eu quebrei porque comprava estoque sem saber o que vendia. Hoje ensino minhas franqueadas a fazerem o oposto." — mesmo gancho, proposta de valor B2B.</p>
+        <div class="acao">Publicar esse reel no próximo Sábado 18h–21h. O algoritmo já tem esse tema indexado como positivo para este perfil — a distribuição inicial será maior que a de um tema novo.</div>
+      </div>
+    </div>
+    <div class="op-card">
+      <div class="op-head">
+        <div class="opnum">04</div>
+        <h4>Lojista estabelecida (maior ticket) está sendo completamente ignorada</h4>
+        <span class="dado-tag">Dado: zero conteúdo B2B direto</span>
+      </div>
+      <div class="op-body">
+        <p>O perfil trata todas as revendedoras como homogêneas. Há dois perfis distintos: (a) iniciante — precisa de segurança, começa com pouco; (b) lojista estabelecida — já vende, decide por preço/prazo/giro. Todo conteúdo atual atende o perfil (a). O perfil (b) — ticket maior por pedido — não encontra nada relevante no feed.</p>
+        <div class="acao">Criar um carrossel específico: "Você já tem loja? Veja por que trabalhar com o meu estoque aumentou a margem de 3 revendedoras." Esse conteúdo tem CPA de aquisição zero e alcança o cliente de maior valor do perfil.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RESUMO EXECUTIVO -->
+<div class="section">
+  <div class="eyebrow">Bloco 09</div>
+  <div class="sec-title">Resumo <span>Executivo</span></div>
+  <div class="sec-sub">Uma página — consulte todo dia. O que fazer amanhã está em destaque.</div>
+
+  <div class="amanha-grid">
+    <div class="amanha-card a1">
+      <h5>Amanhã — prioridade #1</h5>
+      <p>Regularizar conta de anúncios. Substituir link da bio por landing page com 2 CTAs B2B. Arquivar 5 últimos reels operacionais com &lt;200 views. São as 3 mudanças de maior impacto financeiro — sem gravar um único vídeo.</p>
+    </div>
+    <div class="amanha-card a2">
+      <h5>Esta semana — prioridade #2</h5>
+      <p>Publicar versão B2B do tema "eu quebrei" no Sábado 18h–21h. CTA: "comenta FRANQUIA". Publicar carrossel derivado do reel de 19.700 views na Terça. Implementar enquete de qualificação no Story diário.</p>
+    </div>
+    <div class="amanha-card a3">
+      <h5>Este mês — meta</h5>
+      <p>Contas com engajamento: 1.518 → 3.500. Reels com 500+ interações: 0 → 3–5. DMs qualificados de franquia: mensuráveis pela primeira vez. Saves/views por reel: atingir 0,5%+.</p>
+    </div>
+  </div>
+
+  <div class="exec-grid" style="margin-top:20px;">
+    <div class="exec-card">
+      <h4>Posicionamento</h4>
+      <p>A fábrica das revendedoras — de mulher pra mulher, do chão de fábrica até o primeiro pedido entregue, com franquia digital sem risco de encalhe.</p>
+    </div>
+    <div class="exec-card">
+      <h4>Dois públicos — duas comunicações</h4>
+      <ul>
+        <li>Iniciante: storytelling emocional + franquia sem estoque</li>
+        <li>Lojista estabelecida: dado de giro + margem + carrossel B2B</li>
+      </ul>
+    </div>
+    <div class="exec-card">
+      <h4>Mix de formatos</h4>
+      <ul>
+        <li>Reels 50% — topo de funil, storytelling</li>
+        <li>Carrosséis 30% — conversão B2B (2,3× mais eficiente)</li>
+        <li>Stories diários — 84.600 views/mês para monetizar</li>
+        <li>Fotos estáticas: 0% (3,9% das views — desperdício)</li>
+      </ul>
+    </div>
+    <div class="exec-card">
+      <h4>Frequência</h4>
+      <div class="big5">5</div>
+      <p style="font-size:13px; color:var(--muted); margin-top:4px;">posts/semana + Stories diários<br>Melhor reel sempre Sábado 18h–21h</p>
+    </div>
+    <div class="exec-card full">
+      <h4>O que NUNCA faço — erro comprovado nos dados</h4>
+      <ul class="never">
+        <li>Série "mais um pedido saindo" com qualquer variação — comprovadamente 1 view, destrói budget de distribuição do perfil</li>
+        <li>Primeiro frame com caixa de papelão, prateleira ou cena de rua sem rosto humano — morte algorítmica confirmada nos bottom 5</li>
+        <li>CTA emocional no final de reel que deveria converter — "comenta se identificou" não fecha pedido de atacado</li>
+        <li>Publicar melhor reel em dia de semana — Sábado tem 3,5× mais audiência ativa que Segunda (dado real: 52.839 vs 15.185)</li>
+        <li>Hashtag #fypppppp ou qualquer repetição de letras — penalidade de qualidade confirmada pelo Meta desde 2022</li>
+        <li>Stories de repost passivo sem enquete ou link — 84.600 views/mês desperdiçadas com custo zero para mudar</li>
+        <li>Clicar "Turbinar Reel" sem regularizar conta de anúncios — o dinheiro não está veiculando</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  <p>Sistema de Conteúdo + Dados Reais de Insights — <span>@cjotarasteirinhas</span> · Abril 2026</p>
+  <p>CJ Rasteirinhas / VEXX CRM · Goiânia GO · (62) 98148-0687</p>
+</div>
+
+</body>
+</html>
